@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-rpg-engine",
+  "name": "RPG Engine",
+  "version": "0.25.0",
+  "minAppVersion": "1.5.0",
+  "description": "Gamifies notes, tasks, stats, achievements, rewards, spellcasting, crafting, and progression.",
+  "author": "Andrew Edwards",
+  "isDesktopOnly": false
+}
