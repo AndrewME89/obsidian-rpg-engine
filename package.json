@@ -1,5 +1,5 @@
 {
-  "name": "obsidian-rpg-engine",
+  "name": "rpg-engine",
   "version": "0.25.0",
   "description": "Obsidian RPG Engine plugin",
   "main": "main.js",

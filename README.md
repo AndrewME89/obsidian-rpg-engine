@@ -28,7 +28,7 @@ For pre-release builds:
 
 1. Download the release zip from GitHub
 2. Extract it into your vault at:
-   `.obsidian/plugins/obsidian-rpg-engine/`
+   `.obsidian/plugins/rpg-engine/`
 3. Confirm the folder contains at least:
    - `manifest.json`
    - `main.js`
@@ -40,7 +40,7 @@ For pre-release builds:
 For local development:
 
 1. Copy the plugin files into:
-   `.obsidian/plugins/obsidian-rpg-engine/`
+   `.obsidian/plugins/rpg-engine/`
 2. Install dependencies with `npm i`
 3. Build or watch with `npm run dev`
 4. Reload Obsidian
